@@ -5,4 +5,4 @@ Welcome to the ebau_documentation wiki!
 >[!NOTE]
 >Note
 
-#1
+[#1](/user/project/issues/1)
